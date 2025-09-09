@@ -1,0 +1,53 @@
+Locators in Selenium:
+
+What is Locator:
+
+To identify the web element into the web page
+
+
+Totally 8 locators:
+
+1) id, 
+2) name
+3) classname
+4) tagname
+5) link text
+6) partial link text
+7) x-path
+8) cssSelector
+
+
+x-path:
+=======
+
+it is one of the locator to identify the webelement.
+
+Two types of xpath:
+====================
+
+1) relative xpath
+2) absolute xpath
+
+
+1) Relative xpath:
+
+i) single attribute
+ii) multiple attribute
+iii) text() function
+iv) contains() --> Text(), attribute
+v) starts-with() --> text(), attribute
+vi) normalize-space()
+
+
+1) Single attribute:
+===================
+
+sy:   //tagname[@attribute_name='value']
+
+egs:
+//input[@id='email']
+//input[@name='email']
+//input[@class='inputtext _55r1 _6luy']
+//input[@data-testid='royal-email']
+//input[@placeholder='Email or phone number']
+//input[@aria-label='Email or phone number']

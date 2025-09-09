@@ -1,0 +1,14 @@
+1) Annotations
+	@BeforeSuite
+	@AfterSuite
+	@BeforeTest
+	@AfterTest
+	@BeforeClass
+	@AfterClass
+	@BeforeMethod
+	@AfterMethod
+	@Test
+	
+2) Assertion
+	1) Hard Assertion
+	2) Soft Assertion
